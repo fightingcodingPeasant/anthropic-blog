@@ -15,17 +15,17 @@
 
 ## Security & Compliance
 
-- **Apr 30** — [Claude Security is now in public beta](https://claude.com/blog/claude-security-is-now-in-public-beta) *(注：此链接需验证)*
+- **Apr 30** — [Claude Security is now in public beta](https://claude.com/blog/claude-security-public-beta) 
 - **May 21** — [Claude now works with more security and compliance tools](https://claude.com/blog/compliance-api-security-partners)
 - **May 21** — [How our partners are putting Opus to work for cybersecurity](https://claude.com/blog/how-our-partners-are-putting-opus-to-work-for-cybersecurity)
-- **Mar 30** — [Audit Claude Platform activity with the Compliance API](https://claude.com/blog/audit-claude-platform-activity-with-the-compliance-api) *(注：此链接需验证)*
+- **Mar 30** — [Audit Claude Platform activity with the Compliance API](https://claude.com/blog/claude-platform-compliance-api) 
 - **Apr 10** — [Preparing your security program for AI-accelerated offense](https://claude.com/blog/preparing-your-security-program-for-ai-accelerated-offense)
 - **Jun 17** — [Secure access to the Claude Platform with Workload Identity Federation](https://claude.com/blog/workload-identity-federation)
 - **Jun 17** — [Centrally manage authorization for MCP connectors](https://claude.com/blog/enterprise-managed-auth)
 
 ## Enterprise Deployment
 
-- **Apr 9** — [Making Claude Cowork ready for enterprise](https://claude.com/blog/making-claude-cowork-ready-for-enterprise) *(注：此链接需验证)*
+- **Apr 9** — [Making Claude Cowork ready for enterprise](https://claude.com/blog/cowork-for-enterprise) 
 - **Jun 5** — [The Claude Cowork product guide](https://claude.com/blog/the-claude-cowork-product-guide)
 - **Jun 3** — [Best practices for getting started with Claude Cowork](https://claude.com/blog/best-practices-for-getting-started-with-claude-cowork)
 - **May 20** — [How an Anthropic sales leader uses Claude Cowork to run a 4,000-account book](https://claude.com/blog/how-an-anthropic-sales-leader-uses-claude-cowork-to-run-a-4-000-account-book)
@@ -53,6 +53,6 @@
 - **Apr 23** — [The founder's playbook: Building an AI-native startup](https://claude.com/blog/the-founders-playbook)
 - **Mar 19** — [Product management on the AI exponential](https://claude.com/blog/product-management-on-the-ai-exponential)
 - **Mar 13** — [1M context is now generally available for Opus 4.6 and Sonnet 4.6](https://claude.com/blog/1m-context-ga)
-- **Feb 17** — [Increase web search accuracy and efficiency with dynamic filtering](https://claude.com/blog/increase-web-search-accuracy-and-efficiency-with-dynamic-filtering) *(注：此链接需验证)*
-- **Jan 21** — [Eight trends defining how software gets built in 2026](https://claude.com/blog/eight-trends-defining-how-software-gets-built-in-2026) *(注：此链接需验证)*
-- **Jan 28** — [Updates to Claude Team](https://claude.com/blog/updates-to-claude-team) *(注：此链接需验证)*
+- **Feb 17** — [Increase web search accuracy and efficiency with dynamic filtering](https://claude.com/blog/improved-web-search-with-dynamic-filtering)
+- **Jan 21** — [Eight trends defining how software gets built in 2026](https://claude.com/blog/eight-trends-defining-how-software-gets-built-in-2026) 
+- **Jan 28** — [Updates to Claude Team](https://claude.com/blog/claude-team-updates) 
